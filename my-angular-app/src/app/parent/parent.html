@@ -1,0 +1,16 @@
+<div class="parent-box">
+  <h2>Parent Component</h2>
+
+  <p>
+    <strong>Message to Child:</strong> {{ parentMessage }}
+  </p>
+
+  <app-child
+    [childMessage]="parentMessage"
+    (messageEvent)="receiveMessage($event)">
+  </app-child>
+
+  <p>
+    <strong>Message from Child:</strong> {{ messageFromChild || '— none yet —' }}
+  </p>
+</div>
